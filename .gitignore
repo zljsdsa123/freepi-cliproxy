@@ -1,0 +1,15 @@
+# Build output
+*.so
+*.dylib
+*.dll
+*.h
+
+# Local data
+data/
+logs/
+*.log
+
+# Editor
+.DS_Store
+.idea/
+.vscode/
